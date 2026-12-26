@@ -12,7 +12,7 @@ function clean(value, max = 2000) {
     : null;
 }
 
-const TELEGRAM_CHANNEL_ID = "-1004473625541";
+const TELEGRAM_CHANNEL_ID = "-1004351970618";
 
 async function supabaseRequest(path, options = {}) {
   const url = process.env.SUPABASE_URL;
